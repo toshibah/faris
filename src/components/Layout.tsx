@@ -2,6 +2,7 @@ import { Outlet, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import Navbar from './Navbar';
 import Footer from './Footer';
+import Chatbot from './Chatbot';
 import { motion, AnimatePresence } from 'motion/react';
 
 export default function Layout() {
@@ -27,6 +28,7 @@ export default function Layout() {
           </motion.div>
         </AnimatePresence>
       </main>
+      <Chatbot />
       <Footer />
     </div>
   );
